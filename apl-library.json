@@ -1,0 +1,20 @@
+{
+  "name": "fastcrc",
+  "package": "fastcrc",
+  "version": "1.0.0",
+  "title": "مكتبة fastcrc — مكتبة fastcrc للغة APL للغة APL",
+  "description": "مكتبة fastcrc للغة APL. كلمات عربية للغة APL تلف حزمة fastcrc.",
+  "entry": "fastcrc_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "fastcrc"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "fastcrc"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-fastcrc"
+}
