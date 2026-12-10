@@ -3,7 +3,7 @@
  "package": "fastcrc",
  "version": "1.0.0",
  "title": "مكتبة fastcrc للغة APL",
- "description": "مكتبة fastcrc للغة APL. كلمات عربية للغة APL تلف حزمة fastcrc.",
+ "description": "حساب تجزئات CRC بأسماء عربية: متغيّرات CRC-16 لمعايير ARC وAUTOSAR وPROFIBUS.",
  "entry": "fastcrc_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
